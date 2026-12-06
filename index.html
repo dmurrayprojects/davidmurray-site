@@ -390,6 +390,22 @@
     gap:10px;
   }
   footer a{text-decoration:underline; text-underline-offset:2px;}
+  .book-hero{
+    display:grid;
+    grid-template-columns:0.8fr 1.2fr;
+    gap:40px;
+    align-items:start;
+    padding-block:44px 36px;
+  }
+  .book-copy h1{font-size:clamp(2.4rem, 6vw, 3.4rem); line-height:1; margin:0 0 8px; letter-spacing:0.04em; text-transform:uppercase;}
+  .book-copy .sub{margin:0 0 10px; font-family:"Lora", Georgia, serif; font-style:italic; font-size:1.2rem; color:var(--ink-soft);}
+  .book-copy .by{margin:0 0 22px;}
+  .about-grid{display:grid; grid-template-columns:150px 1fr; gap:28px; align-items:start; margin-top:14px;}
+  .about-grid .portrait{max-width:150px;}
+  @media (max-width:640px){
+    .book-hero{grid-template-columns:1fr; gap:24px;}
+    .about-grid{grid-template-columns:1fr;}
+  }
 </style>
 
 <div class="wrap">
@@ -397,58 +413,30 @@
   <nav>
     <div class="brand">David Murray</div>
     <div class="navlinks">
+      <a href="#book">The Book</a>
       <a href="#about">About</a>
-      <a href="#work">The Book</a>
-      <a href="#editions">Get the Book</a>
       <a href="#journal">Journal</a>
     </div>
   </nav>
 
-  <header class="hero" id="about">
-    <div class="portrait"><img src="david-murray.jpg" width="800" height="1000" alt="David Murray"></div>
-    <div class="hero-copy">
-      <span class="eyebrow">Author of Decades</span>
-      <h1>David Murray</h1>
+  <header class="book-hero" id="book">
+    <div>
+      <img class="cover-img" src="decades-cover.jpg" width="800" height="1219" alt="Cover of Decades: Living with the Loss of a Child, by David Murray. A figure walks along a forest path towards the light.">
+      <p class="cover-note">Cover art by Iona Murray</p>
+    </div>
+    <div class="book-copy">
+      <h1>Decades</h1>
       <p class="sub">Living with the Loss of a Child</p>
-      <p class="photo-credit">Photo: Leandra Thomson</p>
+      <p class="by">by <strong>David Murray</strong></p>
+      <p class="lede"><em>&ldquo;Most days I have woken from sleep, blessed with a small interval of time in which my brain is not fully aware that someone is missing.&rdquo;</em></p>
+      <p class="lede">When David Murray's teenage son died, he discovered how little prepares a parent for what follows: the daily shock of remembering, the friends who stop calling, a mind and body that no longer behave as they once did, and a world that carries on regardless. More than a decade later, he wrote this honest and restrained account of what lies ahead for bereaved parents, drawing on his own experience, and on psychology and biology, to suggest more manageable ways to endure it. <em>Decades</em> offers no secrets and no false comfort, only the hard-won reassurance that life can, in time, become bearable again.</p>
+      <p class="lede">For bereaved parents, and for the family, friends, employers and professionals who want to support them.</p>
     </div>
   </header>
 
-  <section id="about-bio">
-    <span class="eyebrow">About</span>
-    <h2>About the author</h2>
-    <p class="lede">Originally from the UK, David lives in Brisbane with his wife, Rosanne. He is the father of Iona, and of Ewan, who died in 2014 at the age of fifteen.</p>
-    <p class="lede">A former teacher, David is a board member of The Compassionate Friends Queensland. He advocates for better workplace support for bereaved parents, and has given evidence on the issue to both the Queensland and federal parliaments. He has also worked with the University of Queensland on research into how employers and mental health professionals can better support bereaved parents.</p>
-    <p class="lede">He keeps fit through running and circuit training, and is the author of the Substack <em>Beyond the Expected</em>.</p>
-  </section>
-
-  <section id="work">
-    <span class="eyebrow">The Book</span>
-    <h2>Decades, out now</h2>
-    <div class="work">
-      <div>
-        <a href="https://www.amazon.com.au/dp/1764982002" target="_blank" rel="noopener">
-          <img class="cover-img" src="decades-cover.jpg" width="800" height="1219" alt="Cover of Decades: Living with the Loss of a Child, by David Murray. A figure walks along a forest path towards the light.">
-        </a>
-        <p class="cover-note">Cover art by Iona Murray</p>
-      </div>
-      <div class="work-copy">
-        <p class="by">Written by <strong>David Murray</strong></p>
-        <h3>Decades: <span style="font-style:italic;">Living with the Loss of a Child</span></h3>
-        <p class="lede"><em>&ldquo;Most days I have woken from sleep, blessed with a small interval of time in which my brain is not fully aware that someone is missing.&rdquo;</em></p>
-        <p class="lede">When David Murray's teenage son died, he discovered how little prepares a parent for what follows: the daily shock of remembering, the friends who stop calling, a mind and body that no longer behave as they once did, and a world that carries on regardless. More than a decade later, he wrote this honest and restrained account of what lies ahead for bereaved parents, drawing on his own experience, and on psychology and biology, to suggest more manageable ways to endure it. <em>Decades</em> offers no secrets and no false comfort, only the hard-won reassurance that life can, in time, become bearable again.</p>
-        <p class="lede">For bereaved parents, and for the family, friends, employers and professionals who want to support them.</p>
-        <div class="btnrow">
-          <a class="btn btn-primary" href="#editions">Get the Book</a>
-          <a class="btn btn-ghost" href="#journal">Read the Journal</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <section id="editions">
     <span class="eyebrow">Get the Book</span>
-    <h2>Editions</h2>
+    <h2>Where to buy</h2>
     <div class="editions">
       <div class="edition">
         <span class="plat">Amazon</span>
@@ -461,8 +449,24 @@
         <span class="plat">Bookshops and libraries</span>
         <span class="status">Available to order</span>
         <p>Bookshops, libraries, hospitals and charities can order <em>Decades</em> using <span style="white-space:nowrap;">ISBN 978-1-7649820-0-9</span>.</p>
-        <p>The ebook is also available on Kobo.</p>
-        <p><a class="btn btn-primary" href="https://www.kobo.com/ww/en/ebook/decades-17" target="_blank" rel="noopener">Buy the ebook on Kobo</a></p>
+        <p>You can also buy the paperback from Booktopia, and the ebook from Kobo.</p>
+        <p style="display:flex;flex-wrap:wrap;gap:10px;"><a class="btn btn-primary" href="https://www.booktopia.com.au/decades-david-murray/book/9781764982009.html" target="_blank" rel="noopener">Buy from Booktopia</a> <a class="btn btn-primary" href="https://www.kobo.com/ww/en/ebook/decades-17" target="_blank" rel="noopener">Buy the ebook on Kobo</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <span class="eyebrow">About</span>
+    <h2>About the author</h2>
+    <div class="about-grid">
+      <div>
+        <div class="portrait"><img src="david-murray.jpg" width="800" height="1000" alt="David Murray"></div>
+        <p class="photo-credit">Photo: Leandra Thomson</p>
+      </div>
+      <div>
+        <p class="lede">Originally from the UK, David lives in Brisbane with his wife, Rosanne. He is the father of Iona, and of Ewan, who died in 2014 at the age of fifteen.</p>
+        <p class="lede">A former teacher, David is a board member of The Compassionate Friends Queensland. He advocates for better workplace support for bereaved parents, and has given evidence on the issue to both the Queensland and federal parliaments. He has also worked with the University of Queensland on research into how employers and mental health professionals can better support bereaved parents.</p>
+        <p class="lede">He keeps fit through running and circuit training, and is the author of the Substack <em>Beyond the Expected</em>.</p>
       </div>
     </div>
   </section>
