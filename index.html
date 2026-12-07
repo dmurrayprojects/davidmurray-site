@@ -407,6 +407,10 @@
     .book-hero{grid-template-columns:1fr; gap:24px;}
     .about-grid{grid-template-columns:1fr;}
   }
+  .support-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px;}
+  .support-list li{font-size:1.05rem;}
+  button.btn{cursor:pointer;}
+  .support-head{font-size:1.1rem;margin:26px 0 0;}
 </style>
 
 <div class="wrap">
@@ -416,7 +420,9 @@
     <div class="navlinks">
       <a href="#book">The Book</a>
       <a href="#about">About</a>
+      <a href="#support">Support</a>
       <a href="#journal">Journal</a>
+      <a href="#contact">Contact</a>
     </div>
   </nav>
 
@@ -476,6 +482,25 @@
     </div>
   </section>
 
+  <section id="support">
+    <span class="eyebrow">Support</span>
+    <h2>Support for bereaved parents</h2>
+    <p class="lede">These organisations offer peer support after the death of a child, from people who have been through it themselves.</p>
+    <h3 class="support-head">Australia</h3>
+    <ul class="support-list">
+      <li><a href="https://tcfqld.org.au/" target="_blank" rel="noopener">The Compassionate Friends Queensland</a></li>
+      <li><a href="https://www.tcfnsw.org.au/" target="_blank" rel="noopener">The Compassionate Friends NSW</a></li>
+      <li><a href="https://www.compassionatefriendsvictoria.org.au/" target="_blank" rel="noopener">The Compassionate Friends Victoria</a></li>
+      <li><a href="https://compassionatefriendssa.org.au/" target="_blank" rel="noopener">The Compassionate Friends South Australia</a></li>
+      <li><a href="https://ladybirdcare.org.au/" target="_blank" rel="noopener">Ladybird Care Foundation</a></li>
+    </ul>
+    <h3 class="support-head">Overseas</h3>
+    <ul class="support-list">
+      <li><a href="https://www.tcf.org.uk/" target="_blank" rel="noopener">The Compassionate Friends (UK)</a></li>
+      <li><a href="https://www.compassionatefriends.org/" target="_blank" rel="noopener">The Compassionate Friends (USA)</a></li>
+    </ul>
+  </section>
+
   <section id="journal">
     <span class="eyebrow">Journal</span>
     <h2>Writing on grief and life after</h2>
@@ -486,6 +511,20 @@
       </div>
       <a class="btn btn-primary" href="https://beyondtheexpected.substack.com/" target="_blank" rel="noopener">Read on Substack →</a>
     </div>
+  </section>
+
+  <section id="contact">
+    <span class="eyebrow">Contact</span>
+    <h2>Get in touch</h2>
+    <p class="lede">To get in touch with David, click below for his email address.</p>
+    <p id="contact-reveal"><button type="button" class="btn btn-primary" id="show-email">Show email address</button></p>
+    <script>
+      document.getElementById('show-email').addEventListener('click', function () {
+        var u = ['con','tact'].join(''), d = ['davidmurray','net','au'].join('.');
+        var a = u + '@' + d;
+        document.getElementById('contact-reveal').innerHTML = '<a href="mailto:' + a + '">' + a + '</a>';
+      });
+    </script>
   </section>
 
   <footer>
